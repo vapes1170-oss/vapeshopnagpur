@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+seo-reports/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
