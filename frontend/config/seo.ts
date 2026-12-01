@@ -56,9 +56,9 @@ export const SITE_CONFIG: BusinessConfig = {
   locale: "en_IN",
   language: "en-IN",
   tagline: "100% Original Authentic",
-  title: "Vape Shop Nagpur — #1 Authentic Store & 30-Min Express Delivery",
+  title: "Vape Shop Nagpur | 100% Authentic & 30-Min Delivery",
   description:
-    "Verified vape shop in Nagpur for 100% genuine disposable vapes, refillable pod kits, coils, and imported nicotine salts with 30-60 minute express delivery.",
+    "Best vape shop in Nagpur for 100% original disposable vapes, pod kits, IQOS & nic salts. Order online for 30-60 min discreet doorstep delivery.",
   deliveryPromise: "Same Day Express Delivery in Nagpur (Within 30-60 Mins)",
   whatsappNumber:
     process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "916265321741",
