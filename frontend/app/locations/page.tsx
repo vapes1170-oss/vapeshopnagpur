@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Clock, MapPin, MessageCircle, Sparkles } from "lucide-react";
+import { ArrowRight, Clock, MapPin, MessageCircle, Sparkles } from "lucide-react";
 import { Navbar } from "@/components/sections/Navbar";
 import { Footer } from "@/components/sections/Footer";
 import { NAGPUR_HUBS } from "@/data/locations";
@@ -70,8 +70,22 @@ export default function LocationsPage() {
             landmarks.
           </p>
 
+          {/* Quick Jump Area Pills */}
+          <div className="mt-6 flex flex-wrap gap-2">
+            {NAGPUR_HUBS.map((hub) => (
+              <Link
+                key={hub.id}
+                href={`/locations/${hub.id}`}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#EAE2D3] bg-white px-3 py-1.5 text-xs font-semibold text-[#0F2135] transition hover:border-[#FD08FC] hover:text-[#B800B8]"
+              >
+                <MapPin className="h-3 w-3 text-[#FD08FC]" aria-hidden="true" />
+                <span>{hub.name}</span>
+              </Link>
+            ))}
+          </div>
+
           {/* 3-Column Hubs Grid */}
-          <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-7 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {NAGPUR_HUBS.map((hub) => (
               <article
                 key={hub.id}
@@ -81,7 +95,12 @@ export default function LocationsPage() {
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <h2 className="text-lg font-extrabold text-[#0F2135]">
-                        {hub.name}
+                        <Link
+                          href={`/locations/${hub.id}`}
+                          className="transition hover:text-[#B800B8]"
+                        >
+                          {hub.name}
+                        </Link>
                       </h2>
                       <p className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-[#B800B8]">
                         <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
@@ -126,17 +145,24 @@ export default function LocationsPage() {
                   </div>
                 </div>
 
-                <div className="mt-5 border-t border-slate-100 pt-3.5">
+                <div className="mt-5 flex items-center gap-2 border-t border-slate-100 pt-3.5">
+                  <Link
+                    href={`/locations/${hub.id}`}
+                    className="inline-flex flex-1 items-center justify-center gap-1 rounded-lg border border-[#EAE2D3] bg-[#FDFBF5] px-3 py-2 text-xs font-bold text-[#0F2135] transition hover:border-[#FD08FC] hover:bg-[#FD08FC]/10"
+                  >
+                    <span>Hub Details</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
                   <a
                     href={getWhatsAppOrderUrl(
                       `Express Delivery in ${hub.name}, Nagpur`
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#0F2135] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#FD08FC] hover:text-slate-950"
+                    className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#0F2135] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#FD08FC] hover:text-slate-950"
                   >
                     <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Order in {hub.name}</span>
+                    <span>Order</span>
                   </a>
                 </div>
               </article>

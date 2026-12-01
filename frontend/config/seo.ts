@@ -19,12 +19,14 @@ export interface BusinessConfig {
   gscVerification: string | null;
 }
 
+const DEFAULT_PRODUCTION_URL = "https://vapeshopnagpur.in";
+
 /**
  * Validates and returns the configured production HTTPS origin.
- * Returns null if unset or invalid (never emits localhost or example.com).
+ * Never emits localhost or example.com.
  */
 export function getProductionSiteUrl(): string | null {
-  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || DEFAULT_PRODUCTION_URL;
   if (!raw) return null;
 
   try {
