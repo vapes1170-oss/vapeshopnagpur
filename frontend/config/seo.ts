@@ -19,7 +19,7 @@ export interface BusinessConfig {
   gscVerification: string | null;
 }
 
-const DEFAULT_PRODUCTION_URL = "https://vapeshopnagpur.in";
+const DEFAULT_PRODUCTION_URL = "https://www.vapeshopnagpur.in";
 
 /**
  * Validates and returns the configured production HTTPS origin.

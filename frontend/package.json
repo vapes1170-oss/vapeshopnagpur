@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "seo:audit": "node scripts/seo-audit.mjs",
+    "seo:links": "node scripts/check-links.mjs",
     "seo:lighthouse": "lhci autorun",
     "seo:check": "npm run build && npm run seo:audit"
   },
