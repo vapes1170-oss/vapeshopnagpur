@@ -76,7 +76,7 @@ export default async function LocationDetailPage({
     "@type": "Store",
     name: `${SITE_CONFIG.brandName} — ${hub.name}`,
     description: hub.description,
-    telephone: "+91-62653-21741",
+    telephone: "+91-88585-21370",
     areaServed: {
       "@type": "Place",
       name: `${hub.name}, Nagpur, Maharashtra`,

@@ -61,8 +61,8 @@ export const SITE_CONFIG: BusinessConfig = {
     "Best vape shop in Nagpur for 100% original disposable vapes, pod kits, IQOS & nic salts. Order online for 30-60 min discreet doorstep delivery.",
   deliveryPromise: "Same Day Express Delivery in Nagpur (Within 30-60 Mins)",
   whatsappNumber:
-    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "916265321741",
-  whatsappDisplayPhone: "+91 62653 21741",
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "918858521370",
+  whatsappDisplayPhone: "+91 88585 21370",
   whatsappDisplayText: "Order on WhatsApp",
   // Set to "/images/home-banner.jpg" (or .webp/.png) once the banner asset is placed in public/images/
   homeBannerImage: null,

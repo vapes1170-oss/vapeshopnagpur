@@ -181,7 +181,7 @@ const CORE_BLOG_POSTS: BlogPost[] = [
       },
       {
         heading: "How to Order for South Nagpur",
-        body: "Message us on WhatsApp (+91 62653 21741) with your device name and landmark, and we dispatch from the nearest hub.",
+        body: "Message us on WhatsApp (+91 88585 21370) with your device name and landmark, and we dispatch from the nearest hub.",
       },
     ],
   },
@@ -361,7 +361,7 @@ const CORE_BLOG_POSTS: BlogPost[] = [
     sections: [
       {
         heading: "3-Step WhatsApp Ordering",
-        body: "Browse our catalog, tap Order on WhatsApp (+91 62653 21741) with your chosen device, share your Nagpur neighborhood and pin code, and our rider dispatches within 30–60 minutes.",
+        body: "Browse our catalog, tap Order on WhatsApp (+91 88585 21370) with your chosen device, share your Nagpur neighborhood and pin code, and our rider dispatches within 30–60 minutes.",
       },
     ],
   },
@@ -399,7 +399,7 @@ const PRODUCT_DEEP_DIVE_POSTS: BlogPost[] = CATALOG_ITEMS.slice(0, 70).map(
         },
         {
           heading: "Same-Day Express Delivery & QR Check",
-          body: `Order ${item.name} directly on WhatsApp (+91 62653 21741) for 20–60 minute discreet doorstep delivery in Dharampeth, Sadar, Sitabuldi, Civil Lines, Ramdaspeth, Laxmi Nagar, and Manish Nagar. Every box arrives factory-sealed with a scannable ${item.brand} QR verification sticker.`,
+          body: `Order ${item.name} directly on WhatsApp (+91 88585 21370) for 20–60 minute discreet doorstep delivery in Dharampeth, Sadar, Sitabuldi, Civil Lines, Ramdaspeth, Laxmi Nagar, and Manish Nagar. Every box arrives factory-sealed with a scannable ${item.brand} QR verification sticker.`,
         },
       ],
     };

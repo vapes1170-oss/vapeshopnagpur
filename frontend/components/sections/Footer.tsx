@@ -83,7 +83,7 @@ export function Footer() {
                 <span>Order or Inquire on WhatsApp</span>
               </a>
               <a
-                href="tel:+916265321741"
+                href="tel:+918858521370"
                 className="text-xs font-semibold text-slate-300 transition hover:text-[#FD08FC]"
               >
                 {SITE_CONFIG.whatsappDisplayPhone}

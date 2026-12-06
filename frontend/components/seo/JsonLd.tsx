@@ -11,7 +11,7 @@ export function JsonLd() {
     ...(baseId ? { "@id": `${baseId}/#organization`, url: siteUrl! } : {}),
     name: SITE_CONFIG.brandName,
     description: SITE_CONFIG.description,
-    telephone: "+91-62653-21741",
+    telephone: "+91-88585-21370",
     logo: baseId ? `${baseId}/logo.jpg` : "/logo.jpg",
     image: baseId ? `${baseId}/opengraph-image` : "/opengraph-image",
     areaServed: NAGPUR_ZONES.map((zone) => ({

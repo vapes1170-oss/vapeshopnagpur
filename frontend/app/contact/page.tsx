@@ -78,7 +78,7 @@ export default function ContactPage() {
                 </a>
 
                 <a
-                  href="tel:+916265321741"
+                  href="tel:+918858521370"
                   className="inline-flex items-center gap-2 rounded-full border border-[#EAE2D3] bg-[#FDFBF5] px-5 py-2.5 text-xs font-bold text-[#0F2135] transition hover:border-[#FD08FC]"
                 >
                   <Phone className="h-3.5 w-3.5 text-[#B800B8]" aria-hidden="true" />
