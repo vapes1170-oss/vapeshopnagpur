@@ -192,6 +192,8 @@ export default async function CategoryDetailPage({
                       href={getWhatsAppOrderUrl(
                         `${item.name} (${item.priceFormatted})`
                       )}
+                      data-whatsapp-link=""
+                      data-whatsapp-text={`Hi Vape Shop Nagpur, I want to order: ${item.name} (${item.priceFormatted})`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex h-7 items-center gap-1 rounded-lg bg-[#0F2135] px-2.5 text-[11px] font-bold text-white hover:bg-[#FD08FC] hover:text-slate-950"

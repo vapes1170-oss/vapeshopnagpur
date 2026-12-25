@@ -59,7 +59,7 @@ export default function ContactPage() {
                   Call or WhatsApp
                 </h2>
                 <p className="mt-2 text-base font-bold text-[#0F2135]">
-                  {SITE_CONFIG.whatsappDisplayPhone}
+                  <span data-phone="">{SITE_CONFIG.whatsappDisplayPhone}</span>
                 </p>
                 <p className="mt-1 text-xs text-slate-500">
                   Instant stock confirmation &amp; 30–60 min Nagpur dispatch
@@ -69,6 +69,8 @@ export default function ContactPage() {
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <a
                   href={getWhatsAppOrderUrl()}
+                  data-whatsapp-link=""
+                  data-whatsapp-text="Hi Vape Shop Nagpur, I would like to place an order."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-[#FD08FC] px-5 py-2.5 text-xs font-extrabold text-slate-950 shadow-sm transition hover:bg-[#ff3dff]"
@@ -79,6 +81,7 @@ export default function ContactPage() {
 
                 <a
                   href="tel:+918858521370"
+                  data-phone-link=""
                   className="inline-flex items-center gap-2 rounded-full border border-[#EAE2D3] bg-[#FDFBF5] px-5 py-2.5 text-xs font-bold text-[#0F2135] transition hover:border-[#FD08FC]"
                 >
                   <Phone className="h-3.5 w-3.5 text-[#B800B8]" aria-hidden="true" />

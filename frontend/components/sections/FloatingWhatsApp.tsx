@@ -5,6 +5,8 @@ export function FloatingWhatsApp() {
   return (
     <a
       href={getWhatsAppOrderUrl()}
+      data-whatsapp-link=""
+      data-whatsapp-text="Hi Vape Shop Nagpur, I would like to place an order."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Order on WhatsApp"

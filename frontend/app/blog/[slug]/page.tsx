@@ -188,6 +188,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
               <a
                 href={getWhatsAppOrderUrl(post.title)}
+                data-whatsapp-link=""
+                data-whatsapp-text={`Hi Vape Shop Nagpur, I want to order: ${post.title}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#FD08FC] px-5 py-2.5 text-xs font-extrabold text-slate-950 transition hover:bg-[#ff3dff]"

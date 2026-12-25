@@ -195,6 +195,8 @@ export default async function LocationDetailPage({
                 href={getWhatsAppOrderUrl(
                   `Express Vape Delivery in ${hub.name}, Nagpur`
                 )}
+                data-whatsapp-link=""
+                data-whatsapp-text={`Hi Vape Shop Nagpur, I want to order: Express Vape Delivery in ${hub.name}, Nagpur`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl bg-[#FD08FC] px-6 py-3 text-sm font-extrabold text-slate-950 transition hover:bg-[#ff3dff]"

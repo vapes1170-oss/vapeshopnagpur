@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import { getProductionSiteUrl, SITE_CONFIG } from "@/config/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { DynamicContactSync } from "@/components/seo/DynamicContactSync";
 import { FloatingWhatsApp } from "@/components/sections/FloatingWhatsApp";
 
 const siteUrl = getProductionSiteUrl();
@@ -53,6 +55,12 @@ export default function RootLayout({
         <JsonLd />
         {children}
         <FloatingWhatsApp />
+        <DynamicContactSync />
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vape-shop-nagpur"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

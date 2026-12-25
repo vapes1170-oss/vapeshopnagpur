@@ -75,6 +75,8 @@ export function Footer() {
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <a
                 href={getWhatsAppOrderUrl()}
+                data-whatsapp-link=""
+                data-whatsapp-text="Hi Vape Shop Nagpur, I would like to place an order."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg bg-[#FD08FC] px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-[#ff3dff]"
@@ -84,6 +86,8 @@ export function Footer() {
               </a>
               <a
                 href="tel:+918858521370"
+                data-phone-link=""
+                data-phone-text=""
                 className="text-xs font-semibold text-slate-300 transition hover:text-[#FD08FC]"
               >
                 {SITE_CONFIG.whatsappDisplayPhone}

@@ -157,6 +157,8 @@ export default function LocationsPage() {
                     href={getWhatsAppOrderUrl(
                       `Express Delivery in ${hub.name}, Nagpur`
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi Vape Shop Nagpur, I want to order: Express Delivery in ${hub.name}, Nagpur`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#0F2135] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#FD08FC] hover:text-slate-950"

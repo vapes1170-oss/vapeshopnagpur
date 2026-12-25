@@ -227,6 +227,8 @@ export function ProductCatalog() {
                       href={getWhatsAppOrderUrl(
                         `${item.name} (${item.priceFormatted})`
                       )}
+                      data-whatsapp-link=""
+                      data-whatsapp-text={`Hi Vape Shop Nagpur, I want to order: ${item.name} (${item.priceFormatted})`}
                       target={SITE_CONFIG.whatsappNumber ? "_blank" : undefined}
                       rel={
                         SITE_CONFIG.whatsappNumber

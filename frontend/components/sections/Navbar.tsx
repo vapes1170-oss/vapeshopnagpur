@@ -94,6 +94,8 @@ export function Navbar() {
 
             <a
               href={getWhatsAppOrderUrl()}
+              data-whatsapp-link=""
+              data-whatsapp-text="Hi Vape Shop Nagpur, I would like to place an order."
               target={SITE_CONFIG.whatsappNumber ? "_blank" : undefined}
               rel={SITE_CONFIG.whatsappNumber ? "noopener noreferrer" : undefined}
               className="inline-flex items-center gap-2 rounded-lg bg-[#FD08FC] px-4 py-2 text-sm font-bold text-slate-950 shadow-sm transition hover:bg-[#ff3dff] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
@@ -142,6 +144,8 @@ export function Navbar() {
               </a>
               <a
                 href={getWhatsAppOrderUrl()}
+                data-whatsapp-link=""
+                data-whatsapp-text="Hi Vape Shop Nagpur, I would like to place an order."
                 target={SITE_CONFIG.whatsappNumber ? "_blank" : undefined}
                 rel={SITE_CONFIG.whatsappNumber ? "noopener noreferrer" : undefined}
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#FD08FC] px-4 py-2.5 text-sm font-bold text-slate-950"
